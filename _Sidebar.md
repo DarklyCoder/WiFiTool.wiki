@@ -1,18 +1,5 @@
 ## Getting Started
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-* [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [%E5%88%9D%E5%A7%8B%E5%8C%96](https://github.com/DarklyCoder/WiFiTool/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96) 
 
-## Migration Guide
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
-
-## Communication
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
-
-## Information
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+## Guide
+* [%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B](https://github.com/DarklyCoder/WiFiTool/wiki/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
